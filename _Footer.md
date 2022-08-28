@@ -1,1 +1,1 @@
-**## Learn Analytics Learn Business Intelligence **
+**Learn Analytics Learn Business Intelligence**
